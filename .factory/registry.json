@@ -6,7 +6,7 @@
       "kind": "template",
       "path": ".factory/templates/intake/PRFAQ.md",
       "description": "Working-backwards brief with kill gate",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -14,7 +14,7 @@
       "kind": "template",
       "path": ".factory/templates/intake/CONSTITUTION.md",
       "description": "Product constitution (non-negotiable principles)",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -22,7 +22,7 @@
       "kind": "template",
       "path": ".factory/templates/spec/spec.md",
       "description": "Feature spec: stories, Given/When/Then, requirements",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -30,7 +30,7 @@
       "kind": "template",
       "path": ".factory/templates/spec/plan.md",
       "description": "Technical plan with constitution check",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -38,7 +38,7 @@
       "kind": "template",
       "path": ".factory/templates/spec/tasks.md",
       "description": "Machine-readable task list (one task = one PR)",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -46,7 +46,7 @@
       "kind": "skill",
       "path": ".claude/skills/prfaq/SKILL.md",
       "description": "Draft and review a PR/FAQ",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -54,7 +54,7 @@
       "kind": "skill",
       "path": ".claude/skills/interview-to-spec/SKILL.md",
       "description": "Interview to spec, plan and tasks",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -62,7 +62,7 @@
       "kind": "skill",
       "path": ".claude/skills/factory-triage/SKILL.md",
       "description": "Triage an issue into a hand-off",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -70,7 +70,7 @@
       "kind": "agent",
       "path": ".claude/agents/factory-verifier.md",
       "description": "Read-only verifier subagent",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -78,7 +78,7 @@
       "kind": "script",
       "path": ".factory/scripts/gates.sh",
       "description": "Deterministic gate verdict",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "2.0"
     },
     {
@@ -86,7 +86,7 @@
       "kind": "script",
       "path": ".factory/scripts/intake.py",
       "description": "Spec checks, backlog generator, design tokens",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     },
     {
@@ -94,7 +94,7 @@
       "kind": "workflow",
       "path": ".github/workflows/factory-implement.yml",
       "description": "Issue to verified draft PR",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "2.0"
     },
     {
@@ -102,7 +102,7 @@
       "kind": "workflow",
       "path": ".github/workflows/factory-automerge.yml",
       "description": "Qualified Tier 0 auto-merge (off by default)",
-      "owner": "@arielzin33-creator",
+      "owner": "@arielzinger123",
       "version": "1.0"
     }
   ]
