@@ -3,7 +3,7 @@ artifact: tasks
 id: 002-invites-limits-retention
 plan: specs/002-invites-limits-retention/plan.md
 status: approved         # draft | approved
-approved_by: "arielzin33-creator"
+approved_by: "arielzinger123"
 approved_on: "2026-11-08"
 ---
 

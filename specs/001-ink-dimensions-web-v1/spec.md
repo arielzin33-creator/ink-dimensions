@@ -3,7 +3,7 @@ artifact: spec
 id: 001-ink-dimensions-web-v1
 product: Ink Dimensions
 status: approved         # draft | approved
-approved_by: "arielzin33-creator"
+approved_by: "arielzinger123"
 approved_on: "2026-11-08"
 constitution: docs/product/CONSTITUTION.md
 ---

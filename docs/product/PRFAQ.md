@@ -2,7 +2,7 @@
 artifact: prfaq
 product: Ink Dimensions
 status: approved         # draft | approved | killed
-approved_by: "arielzin33-creator"  # GitHub login of the approving human
+approved_by: "arielzinger123"  # GitHub login of the approving human
 approved_on: "2026-11-05"          # YYYY-MM-DD
 ---
 
